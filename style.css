@@ -1,0 +1,277 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #131313;
+}
+
+.page {
+    min-height: 100vh;
+}
+
+.projects {
+    min-height: 100vh;
+    padding: 110px 20px;
+    background-color: #131313;
+}
+
+.projects__content {
+    display: flex;
+    max-width: 1170px;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+.projects__info {
+    width: 40%;
+    padding-top: 70px;
+}
+
+.projects__slider {
+    width: 60%;
+}
+
+.projects__title-wrapper {
+    display: flex;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.projects__title {
+    margin: 0;
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.35;
+    text-transform: uppercase;
+    color: #e3b873;
+}
+
+.projects__line {
+    display: block;
+    width: 90px;
+    height: 1px;
+    margin-bottom: 18px;
+    background-color: #e3b873;
+}
+
+.projects__description {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    margin: 0 0 45px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #ffffff;
+}
+
+.projects__details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 30px;
+    margin-bottom: 70px;
+}
+
+.projects__detail-title {
+    margin: 0 0 10px;
+    font-family: "Yeseva One", serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.3;
+    text-transform: uppercase;
+    color: #e3b873;
+}
+
+.projects__detail-text {
+    margin: 0;
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+    white-space: pre-line;
+    color: #ffffff;
+}
+
+.projects__controls {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.projects__controls {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.projects__arrow {
+    width: 70px;
+    height: 24px;
+    border: none;
+    padding: 0;
+    font-size: 0;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-size: 42px 14px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+#prev-button {
+    background-image: url("images/arrow-left.svg");
+    background-position: left center;
+}
+
+#next-button {
+    background-image: url("images/arrow-right.svg");
+    background-position: right center;
+}
+
+.projects__arrow:hover {
+    opacity: 0.7;
+}
+
+.projects__dots {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.projects__dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.projects__dot--active {
+    background-color: #ffffff;
+}
+
+.projects__tabs {
+    display: flex;
+    gap: 60px;
+    margin-bottom: 45px;
+}
+
+.projects__tab {
+    padding: 0 0 7px;
+    border: none;
+    font-family: "Yeseva One", serif;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.3);
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.projects__tab--active {
+    color: #e3b873;
+    border-bottom: 1px solid #e3b873;
+}
+
+.projects__image {
+    display: block;
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+@media (max-width: 1024px) {
+    .projects {
+        padding: 70px 20px;
+    }
+
+    .projects__content {
+        gap: 35px;
+    }
+
+    .projects__tabs {
+        gap: 30px;
+    }
+
+    .projects__image {
+        height: 420px;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects__content {
+        flex-direction: column;
+    }
+
+    .projects__info,
+    .projects__slider {
+        width: 100%;
+    }
+
+    .projects__info {
+        padding-top: 0;
+    }
+
+    .projects__description {
+        max-width: 100%;
+    }
+
+    .projects__tabs {
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 25px;
+    }
+
+    .projects__image {
+        height: 360px;
+    }
+
+    .projects__controls {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects {
+        padding: 45px 16px;
+    }
+
+    .projects__title-wrapper {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .projects__line {
+        display: none;
+    }
+
+    .projects__title {
+        font-size: 24px;
+    }
+
+    .projects__description {
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .projects__details {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    .projects__tabs {
+        display: none;
+    }
+
+    .projects__image {
+        height: 260px;
+    }
+}

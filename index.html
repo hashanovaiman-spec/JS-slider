@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed projects slider</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Yeseva+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="page">
+        <section class="projects">
+            <div class="projects__content">
+                <div class="projects__info">
+                    <div class="projects__title-wrapper">
+                        <h1 class="projects__title">
+                            Completed<br>projects
+                        </h1>
+                        <span class="projects__line"></span>
+                    </div>
+
+                    <p class="projects__description">
+                        Only a small part of the work performed by our company is presented
+                        on the site. For 14 years on in the construction <br> market we have made
+                        happy more than 1000 families
+                    </p>
+
+                    <div class="projects__details">
+                        <div class="projects__detail">
+                            <h2 class="projects__detail-title">City:</h2>
+                            <p class="projects__detail-text" id="city"></p>
+                        </div>
+
+                        <div class="projects__detail">
+                            <h2 class="projects__detail-title">Apartment area:</h2>
+                            <p class="projects__detail-text" id="area"></p>
+                        </div>
+
+                        <div class="projects__detail">
+                            <h2 class="projects__detail-title">Repair time:</h2>
+                            <p class="projects__detail-text" id="time"></p>
+                        </div>
+
+                        <div class="projects__detail">
+                            <h2 class="projects__detail-title">Repair cost:</h2>
+                            <p class="projects__detail-text" id="cost"></p>
+                        </div>
+                    </div>
+
+                    <div class="projects__controls">
+                        <button class="projects__arrow" id="prev-button" type="button" aria-label="Предыдущий слайд">
+                            ←
+                        </button>
+
+                        <div class="projects__dots" id="dots"></div>
+
+                        <button class="projects__arrow" id="next-button" type="button" aria-label="Следующий слайд">
+                            →
+                        </button>
+                    </div>
+                </div>
+
+                <div class="projects__slider">
+                    <div class="projects__tabs" id="tabs"></div>
+
+                    <img class="projects__image" id="project-image" src="" alt="">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
